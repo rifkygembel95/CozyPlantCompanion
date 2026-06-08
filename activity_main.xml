@@ -1,0 +1,85 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    android:id="@+id/rootContainer"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/ambienceVisual"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#42202020" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="26dp"
+        android:paddingEnd="26dp"
+        android:paddingTop="80dp"
+        android:paddingBottom="48dp">
+
+        <Space
+            android:layout_width="1dp"
+            android:layout_height="120dp" />
+
+        <ImageView
+            android:id="@+id/companionPlant"
+            android:layout_width="176dp"
+            android:layout_height="176dp"
+            android:layout_marginStart="-22dp"
+            android:layout_marginBottom="18dp"
+            android:scaleType="fitCenter"
+            android:alpha="0.95" />
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cozy Plant Companion"
+            android:textColor="#FFF7F0"
+            android:textSize="24sp"
+            android:shadowColor="#66000000"
+            android:shadowRadius="5" />
+
+        <TextView
+            android:id="@+id/companionState"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:textColor="#FFF8F2"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/ambienceState"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:textColor="#EFE2D6"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/dialogueState"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="17dp"
+            android:background="#4D1F1F1F"
+            android:textColor="#FFF9F5"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:shadowColor="#66000000"
+            android:shadowRadius="4" />
+
+    </LinearLayout>
+
+</FrameLayout>
